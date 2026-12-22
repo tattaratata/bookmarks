@@ -1,0 +1,124 @@
+:root {
+    --guide-accent: #3730a3;
+    --guide-surface: #f7f8fc;
+}
+
+[data-bs-theme="dark"] {
+    --guide-accent: #b7beff;
+    --guide-surface: #242734;
+}
+
+body::before {
+    background-image: none;
+}
+
+.navbar.fixed-top {
+    background: var(--bs-body-bg) !important;
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.navbar .navbar-brand {
+    font-weight: 700;
+}
+
+.navbar #navbar-collapse {
+    display: flex;
+    flex-basis: auto;
+    flex-grow: 0;
+    margin-inline-start: auto;
+}
+
+.navbar #navbar-collapse > .navbar-nav {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.bookmark-guide {
+    min-width: 0;
+    padding-bottom: 3rem;
+}
+
+.bookmark-guide h1 {
+    font-size: clamp(2.2rem, 5vw, 3.25rem);
+    font-weight: 750;
+    letter-spacing: -0.035em;
+    margin: 0 0 1.75rem;
+}
+
+.bookmark-folder > h2 {
+    border-bottom: 1px solid var(--bs-border-color);
+    font-size: 1.5rem;
+    font-weight: 650;
+    padding-bottom: 0.55rem;
+}
+
+.bookmark-folder > ul {
+    padding-inline-start: 1.2rem;
+}
+
+.bookmark-folder li {
+    line-height: 1.55;
+    margin-block: 0.18rem;
+    overflow-wrap: anywhere;
+}
+
+.bookmark-folder li::marker {
+    color: var(--bs-secondary-color);
+}
+
+.bookmark-folder .bookmark-folder {
+    border-inline-start: 2px solid var(--bs-border-color);
+    margin-block: 1.25rem;
+    padding-inline-start: 1rem;
+}
+
+.bookmark-folder .bookmark-folder h3 {
+    font-size: 1.1rem;
+    font-weight: 650;
+}
+
+.bookmark-folder a,
+.bookmark-outline a {
+    color: var(--guide-accent);
+    text-underline-offset: 0.15em;
+}
+
+.bookmark-outline {
+    background: var(--guide-surface);
+    border: 1px solid var(--bs-border-color);
+    border-radius: 0.6rem;
+    font-size: 0.9rem;
+    margin-block-end: 1.5rem;
+    padding: 1rem;
+}
+
+.bookmark-outline p {
+    color: var(--bs-emphasis-color);
+    font-weight: 650;
+    margin: 0 0 0.4rem;
+}
+
+.bookmark-outline ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.bookmark-outline ul ul {
+    margin-inline-start: 0.65rem;
+    padding-inline-start: 0.65rem;
+    border-inline-start: 1px solid var(--bs-border-color);
+}
+
+.bookmark-outline a {
+    display: inline-block;
+    padding-block: 0.14rem;
+}
+
+@media (min-width: 992px) {
+    .bookmark-outline {
+        position: sticky;
+        top: 5rem;
+    }
+}
